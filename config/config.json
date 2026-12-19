@@ -1,0 +1,27 @@
+{
+  "project_name": "Ixigo Flight Search Automation",
+  "base_url": "https://www.ixigo.com/",
+  "expected_title_keywords": [
+    "ixigo",
+    "Flight"
+  ],
+  "browser": "chrome",
+  "browser_options": {
+    "maximize": true,
+    "headless": false,
+    "disable_notifications": true,
+    "disable_blink_automation": true,
+    "page_load_strategy": "normal"
+  },
+  "timeouts": {
+    "explicit_wait": 20,
+    "page_load_timeout": 45,
+    "implicit_wait": 0,
+    "short_wait": 5
+  },
+  "paths": {
+    "test_data_csv": "test_data/test_data.csv",
+    "screenshots_dir": "screenshots",
+    "reports_dir": "reports"
+  }
+}

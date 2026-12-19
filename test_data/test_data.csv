@@ -1,0 +1,6 @@
+test_case_id,source_city,destination_city,departure_date,return_date,traveller_count,expected_result
+TC_SEARCH_01,Delhi,Mumbai,2027-01-15,,1,PASS
+TC_SEARCH_02,Bengaluru,Hyderabad,2027-01-20,2027-01-25,2,PASS
+TC_INVALID_01,Delhi,Delhi,2027-01-15,,1,ERROR_SAME_CITY
+TC_INVALID_02,Mumbai,,2027-01-15,,1,ERROR_MISSING_INPUT
+TC_INVALID_03,XyzInvalidCity123,Mumbai,2027-01-15,,1,ERROR_INVALID_CITY
